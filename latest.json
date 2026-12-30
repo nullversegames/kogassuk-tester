@@ -1,69 +1,69 @@
 {
  "protocol": 1,
  "title": "코가 쑥 테스터판",
- "version": "1.4.1",
- "build": 3,
+ "version": "1.4.2",
+ "build": 4,
  "notes": [
-  "우클릭하면 공격 네 칸이 다 뜨고, 잠긴 공격이 언제 열리는지 보여요"
+  "집이 더 버텨요. 코를 많이 키워도 한 대에 다 부서지지 않아요"
  ],
  "pck": {
-  "size": 209833568,
-  "sha256": "28d65b0673b68ed5bd64746d86f71f1e14f11124d77a625999fa654295ae808b",
+  "size": 209833968,
+  "sha256": "0b88a63fe79fbedfa2c352617a41653807df5d91c8a827d6b18d93880980baad",
   "parts": [
    {
-    "name": "game-3.1.bin",
+    "name": "game-4.1.bin",
     "size": 20000000,
-    "sha256": "3b33b6b079abb2a6900fb5562092809b1e9b23fdbf3b43004d162068196a5ebc"
+    "sha256": "5fb9ceffdd25726f780c7bc7212964baf41dec749761d116d0cd016dce095b82"
    },
    {
-    "name": "game-3.2.bin",
+    "name": "game-4.2.bin",
     "size": 20000000,
-    "sha256": "afa596b9840ae3e18724cb59392b0f3dca14582e3ed41eb64b1f0c39a1ba7736"
+    "sha256": "8fcf4913029810ddba274ace074108ce95eda75986c5cc362003413fd79d1843"
    },
    {
-    "name": "game-3.3.bin",
+    "name": "game-4.3.bin",
     "size": 20000000,
-    "sha256": "73f1c1867c60b496d46fdc467641bf5e34f28a8adfdb06221173e8be2c482956"
+    "sha256": "d7261195c5bfd22b22355372b61d8a901fd31de293b469eb2d60d6ba65c9f4dc"
    },
    {
-    "name": "game-3.4.bin",
+    "name": "game-4.4.bin",
     "size": 20000000,
-    "sha256": "0f1fd6f787877d18f7f080568bbed1ab776821ca67a84bddad3a53fc00807fc6"
+    "sha256": "db864b27db88c1f230a8c628f7dfff3aa18e659518faaf5f4661e38275befe07"
    },
    {
-    "name": "game-3.5.bin",
+    "name": "game-4.5.bin",
     "size": 20000000,
-    "sha256": "cc1ac5bcb101cb89b73f3ca3285df99773714f22ab149db85e050214fbea8ac4"
+    "sha256": "720422ae7dab90e71b55476366c7c36b4fad4b263a1e0dff6095f4943e3a3286"
    },
    {
-    "name": "game-3.6.bin",
+    "name": "game-4.6.bin",
     "size": 20000000,
-    "sha256": "3c41c33993f441570d8b77162d41cb9aa74cb0e38658d433458dcf4f516ee288"
+    "sha256": "581da77329a744417c537a53002011445f1d1bbfaf7ae1228afbf080425cd5f3"
    },
    {
-    "name": "game-3.7.bin",
+    "name": "game-4.7.bin",
     "size": 20000000,
-    "sha256": "3c8a89bb241eb978e59f399ba6e8f5228250665f6ec0bb6d0d1771061c047660"
+    "sha256": "652c5e9494cf1e089c329772d0660e05d04525a091412cd8ae040d8f66551806"
    },
    {
-    "name": "game-3.8.bin",
+    "name": "game-4.8.bin",
     "size": 20000000,
-    "sha256": "30ba81291ffccd35385d7211b0c7705592521658ba37bdeb1b94f6c0e2361467"
+    "sha256": "34471ced022dcf27669494c709cd4142383867217af228bbff7ae47b2ad45c2f"
    },
    {
-    "name": "game-3.9.bin",
+    "name": "game-4.9.bin",
     "size": 20000000,
-    "sha256": "862c39b16443bd764e6f08e0b1fee07b41793e4d3d863e3432e5efdc73326566"
+    "sha256": "36d847fb1e22e39107e9b9e1ff4ece164d08beb1678fe16037289abbdea845c0"
    },
    {
-    "name": "game-3.10.bin",
+    "name": "game-4.10.bin",
     "size": 20000000,
-    "sha256": "293271b29f1f35a307ee3e4b204679df90c689e0c5494fffbd3eedb49c158477"
+    "sha256": "392dac3a2ec006ae8f57e80b63f639e6b46b37bdae1697e9f71fd1df93a8eadf"
    },
    {
-    "name": "game-3.11.bin",
-    "size": 1226841,
-    "sha256": "9bc88afaa2e58b7fedab530f1ce7a83b54b68932958a3b1163d3c82c15d5f18e"
+    "name": "game-4.11.bin",
+    "size": 1227154,
+    "sha256": "ebebcf6f836739b7f89630a594fb42e4cb902f0d3d069671f87e478e2d547d25"
    }
   ]
  }
