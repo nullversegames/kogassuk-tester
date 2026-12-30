@@ -1,72 +1,69 @@
 {
  "protocol": 1,
  "title": "코가 쑥 테스터판",
- "version": "1.4.0",
- "build": 2,
+ "version": "1.4.1",
+ "build": 3,
  "notes": [
-  "첫 밤부터 꾹 누르면 게이지가 차고, 많이 모을수록 세게 나가요",
-  "하는 법을 하나씩 해 보며 배워요",
-  "강화 네 칸이 늘 보여요",
-  "코가 길어질 때마다 거짓말을 해요"
+  "우클릭하면 공격 네 칸이 다 뜨고, 잠긴 공격이 언제 열리는지 보여요"
  ],
  "pck": {
-  "size": 209833056,
-  "sha256": "e264a8a6a4f29a3369b1721d10c95b2cb380a72e86c2d4c21dd5dfadc333ce33",
+  "size": 209833568,
+  "sha256": "28d65b0673b68ed5bd64746d86f71f1e14f11124d77a625999fa654295ae808b",
   "parts": [
    {
-    "name": "game-2.1.bin",
+    "name": "game-3.1.bin",
     "size": 20000000,
-    "sha256": "2b71f3fbb10fd5e4e83290fc39e05a9ef0e8fbe75609527e657ceac184dd3cdc"
+    "sha256": "3b33b6b079abb2a6900fb5562092809b1e9b23fdbf3b43004d162068196a5ebc"
    },
    {
-    "name": "game-2.2.bin",
+    "name": "game-3.2.bin",
     "size": 20000000,
     "sha256": "afa596b9840ae3e18724cb59392b0f3dca14582e3ed41eb64b1f0c39a1ba7736"
    },
    {
-    "name": "game-2.3.bin",
+    "name": "game-3.3.bin",
     "size": 20000000,
     "sha256": "73f1c1867c60b496d46fdc467641bf5e34f28a8adfdb06221173e8be2c482956"
    },
    {
-    "name": "game-2.4.bin",
+    "name": "game-3.4.bin",
     "size": 20000000,
     "sha256": "0f1fd6f787877d18f7f080568bbed1ab776821ca67a84bddad3a53fc00807fc6"
    },
    {
-    "name": "game-2.5.bin",
+    "name": "game-3.5.bin",
     "size": 20000000,
     "sha256": "cc1ac5bcb101cb89b73f3ca3285df99773714f22ab149db85e050214fbea8ac4"
    },
    {
-    "name": "game-2.6.bin",
+    "name": "game-3.6.bin",
     "size": 20000000,
     "sha256": "3c41c33993f441570d8b77162d41cb9aa74cb0e38658d433458dcf4f516ee288"
    },
    {
-    "name": "game-2.7.bin",
+    "name": "game-3.7.bin",
     "size": 20000000,
     "sha256": "3c8a89bb241eb978e59f399ba6e8f5228250665f6ec0bb6d0d1771061c047660"
    },
    {
-    "name": "game-2.8.bin",
+    "name": "game-3.8.bin",
     "size": 20000000,
     "sha256": "30ba81291ffccd35385d7211b0c7705592521658ba37bdeb1b94f6c0e2361467"
    },
    {
-    "name": "game-2.9.bin",
+    "name": "game-3.9.bin",
     "size": 20000000,
     "sha256": "862c39b16443bd764e6f08e0b1fee07b41793e4d3d863e3432e5efdc73326566"
    },
    {
-    "name": "game-2.10.bin",
+    "name": "game-3.10.bin",
     "size": 20000000,
-    "sha256": "e5d0a2153250b969eeb27b5f56aa73571e4c5b767a60203703235098327314ab"
+    "sha256": "293271b29f1f35a307ee3e4b204679df90c689e0c5494fffbd3eedb49c158477"
    },
    {
-    "name": "game-2.11.bin",
-    "size": 1226729,
-    "sha256": "f6192800930ab31dd2a30e468920af3386f7bdc06c45557cfc4b3681f4713ada"
+    "name": "game-3.11.bin",
+    "size": 1226841,
+    "sha256": "9bc88afaa2e58b7fedab530f1ce7a83b54b68932958a3b1163d3c82c15d5f18e"
    }
   ]
  }
