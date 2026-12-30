@@ -1,0 +1,72 @@
+{
+ "protocol": 1,
+ "title": "코가 쑥 테스터판",
+ "version": "1.3.3",
+ "build": 1,
+ "notes": [
+  "피노키오 코가 둘로 보이던 것을 고쳤어요",
+  "첫 화면에서 단추를 오갈 때 코가 바로 따라와요",
+  "여는 장면에서 할아버지 팔이 화면을 가리던 것을 고쳤어요"
+ ],
+ "pck": {
+  "size": 209826720,
+  "sha256": "b6a299826ac7474068e5c44882c80c959795748baa9a744a8729093f6773fbc2",
+  "parts": [
+   {
+    "name": "game-1.1.bin",
+    "size": 20000000,
+    "sha256": "a4daca4a28dbac22e7948b8bb6e84bf382a39a0982d9288c8f46d477533c071a"
+   },
+   {
+    "name": "game-1.2.bin",
+    "size": 20000000,
+    "sha256": "1834caa58a37271a85b11930663d1ac73a8b8a06270cb4faa07726b9f8daf198"
+   },
+   {
+    "name": "game-1.3.bin",
+    "size": 20000000,
+    "sha256": "ca716756d0e28009f27e97aa034660fdfc4d4d1287a35deeea52edebfd444b40"
+   },
+   {
+    "name": "game-1.4.bin",
+    "size": 20000000,
+    "sha256": "7a49474080bc5d6e69d44818dc404e0ad4d19a60a61af0a48e4d6eede14b7f1b"
+   },
+   {
+    "name": "game-1.5.bin",
+    "size": 20000000,
+    "sha256": "f8f6ad3e73c1d154625fa509ab77dbae402bad31f0b00c26b1c3ba811baf288c"
+   },
+   {
+    "name": "game-1.6.bin",
+    "size": 20000000,
+    "sha256": "753f3ce2e91527d1633f59d4f0906235207866dd67923c47d760dc02171cdce5"
+   },
+   {
+    "name": "game-1.7.bin",
+    "size": 20000000,
+    "sha256": "8dad3aae6a92f7b48febd4fca8a907018bbfe67673c6dab5cc39845a351dce63"
+   },
+   {
+    "name": "game-1.8.bin",
+    "size": 20000000,
+    "sha256": "913986912c4d1c54d03730cafc16200775b4d441fd96f72e15f5280ea19739a2"
+   },
+   {
+    "name": "game-1.9.bin",
+    "size": 20000000,
+    "sha256": "69ab61d32dfc1369b56485cc5529bf43c8f6138ae5213ce914b8604ba40dc9e9"
+   },
+   {
+    "name": "game-1.10.bin",
+    "size": 20000000,
+    "sha256": "14b6ca90f20ab1975c5ba88b800d9697e4392942f7245059273c4710059e4012"
+   },
+   {
+    "name": "game-1.11.bin",
+    "size": 1220492,
+    "sha256": "ea0975c796f927542a1c15fd3e29efccb8b53dc52995cfb88f6dbc6ca3919a6b"
+   }
+  ]
+ }
+}
