@@ -1,73 +1,72 @@
 {
  "protocol": 1,
  "title": "코가 쑥 테스터판",
- "version": "1.6.0",
- "build": 6,
+ "version": "1.7.0",
+ "build": 7,
  "notes": [
-  "2장 인형극장을 새로 만들었어요. 피노키오가 커져서 관객이 도망치고, 무대부터 객석, 정문까지 극장을 부숴요",
-  "장이 바뀔 때마다 지금 세상이 더 큰 세상 속 작은 장난감이었음이 드러나요",
-  "1장 끝에서 코가 하늘에 톡 닿아요",
-  "마지막 성 뒤에 결말이 생겼어요",
-  "F9 를 거듭 누르면 장면을 차례로 볼 수 있어요"
+  "새 5장 인형 공장: 상어 배를 찢고 나오면 그 상어는 공장에서 만든 인형이었어요",
+  "조립 벨트, 찍는 기계, 인형 창고, 굴뚝과 정문을 네 밤에 걸쳐 부숴요",
+  "공장이 무너지면 할아버지의 공방(이제 6장)으로 이어져요",
+  "결말 화면 귀퉁이를 가리던 검은 물체를 치웠어요"
  ],
  "pck": {
-  "size": 210012056,
-  "sha256": "340a91507a3fb417c0e500a7fbff3ceba838fb48b3b1cc83cda452a40d682237",
+  "size": 215415392,
+  "sha256": "e1e6c584fd02d71599dbe83fd7e4ef079f64853aa065ee26dbb2bb3c1c8812a5",
   "parts": [
    {
-    "name": "game-6.1.bin",
+    "name": "game-7.1.bin",
     "size": 20000000,
-    "sha256": "b13c0ccb53a357696cd8bdae4218d211bcc0e7a88404617955f0a12dd73cac46"
+    "sha256": "6e4aab12a2e948e7c9e284535b418957128114393c1091987141dff4e1c81069"
    },
    {
-    "name": "game-6.2.bin",
+    "name": "game-7.2.bin",
     "size": 20000000,
-    "sha256": "a691b044bce9f7af7d2f028393d23b074bc5a38f66d934dc321f9019e2523883"
+    "sha256": "8fcf4913029810ddba274ace074108ce95eda75986c5cc362003413fd79d1843"
    },
    {
-    "name": "game-6.3.bin",
+    "name": "game-7.3.bin",
     "size": 20000000,
-    "sha256": "b42264e651fc883c0c4306425c044071565517532c57ffc14c2e892e6ae0ae59"
+    "sha256": "d7261195c5bfd22b22355372b61d8a901fd31de293b469eb2d60d6ba65c9f4dc"
    },
    {
-    "name": "game-6.4.bin",
+    "name": "game-7.4.bin",
     "size": 20000000,
-    "sha256": "088a4be1dd4a2ac850b826550b49e4c3d8510adfd977d43bc10e57b4e3b58a44"
+    "sha256": "db864b27db88c1f230a8c628f7dfff3aa18e659518faaf5f4661e38275befe07"
    },
    {
-    "name": "game-6.5.bin",
+    "name": "game-7.5.bin",
     "size": 20000000,
-    "sha256": "eea14b590a7af27345964ad79b338f212babb78660f7fe08ace73a1cdcbab22d"
+    "sha256": "720422ae7dab90e71b55476366c7c36b4fad4b263a1e0dff6095f4943e3a3286"
    },
    {
-    "name": "game-6.6.bin",
+    "name": "game-7.6.bin",
     "size": 20000000,
-    "sha256": "e2b181a51eb7107cfad6af46aa201e3f0c6b72e6efe184e0eda2cad98b9cdaa5"
+    "sha256": "581da77329a744417c537a53002011445f1d1bbfaf7ae1228afbf080425cd5f3"
    },
    {
-    "name": "game-6.7.bin",
+    "name": "game-7.7.bin",
     "size": 20000000,
-    "sha256": "54619624cc22bcc61661c746b2e02089c2d08deb2d714aa165b6555848ed5ee8"
+    "sha256": "652c5e9494cf1e089c329772d0660e05d04525a091412cd8ae040d8f66551806"
    },
    {
-    "name": "game-6.8.bin",
+    "name": "game-7.8.bin",
     "size": 20000000,
-    "sha256": "f8d46ad7d8c3de7348da95d446a09fa406a925fdd8a379b83e87b1a390a95a28"
+    "sha256": "34471ced022dcf27669494c709cd4142383867217af228bbff7ae47b2ad45c2f"
    },
    {
-    "name": "game-6.9.bin",
+    "name": "game-7.9.bin",
     "size": 20000000,
-    "sha256": "efc3cffa31ab66d6fdb50eb181de194a3b10b44cf14ad1e938616810b8addb5c"
+    "sha256": "4bee5f26f0608d0fc445e839e6e7d0ffade543b9bc638c97fda9910febcf49c8"
    },
    {
-    "name": "game-6.10.bin",
+    "name": "game-7.10.bin",
     "size": 20000000,
-    "sha256": "fc09e11ab0e0b8843ad1df00e1ebef867fe6bc99d3b3fa336a4ecaf8fe7438cd"
+    "sha256": "65cc8ecd671f0846ea6548f104cb9945a29a6f30c735a589fa8c977bf7a110cc"
    },
    {
-    "name": "game-6.11.bin",
-    "size": 1382883,
-    "sha256": "ad28bd3bc49c444344a36ec0f154b6664b8064577054a388039c1f67c1b1c966"
+    "name": "game-7.11.bin",
+    "size": 6405432,
+    "sha256": "024953e67985e3a14df89ffd2565367d173cbcef76e824d23b6484ea7c1c4287"
    }
   ]
  }
